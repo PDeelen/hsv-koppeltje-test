@@ -52,17 +52,7 @@ const csvUrl = id =>
   `${BASIS_URL}${id}&single=true&output=csv`;
 
 let DATA;
-const opgeslagenView = localStorage.getItem('hsv-view');
-
-let view = [
-  'home',
-  'stand',
-  'wedstrijden',
-  'zondag',
-  'nacompetitie',
-  'deelnemers',
-  'vissen'
-].includes(opgeslagenView) ? opgeslagenView : 'home';
+let view = 'home';
 
 fetch('data.json')
   .then(r => {
@@ -912,7 +902,6 @@ function table(headers, rows) {
 }
 
 function render() {
-  localStorage.setItem('hsv-view', view);
 
   const el = document.querySelector('#content');
   
