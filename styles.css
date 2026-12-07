@@ -737,3 +737,9 @@ footer {
 .home-view .home-dashboard {
   padding-bottom: 30px;
 }
+
+/* Oude header verbergen op de startpagina */
+
+.home-view > header {
+  display: none !important;
+}
