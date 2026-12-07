@@ -902,7 +902,6 @@ function table(headers, rows) {
 }
 
 function render() {
-function render() {
   const el = document.querySelector('#content');
 
   if (view === 'home') {
