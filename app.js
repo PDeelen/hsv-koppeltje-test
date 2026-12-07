@@ -923,37 +923,49 @@ function render() {
 
         <div class="dashboard-grid">
           <button class="dashboard-tile" data-view="stand">
-            <span class="tile-icon">🏆</span>
+            <span class="tile-icon">
+  <svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v2a4 4 0 0 0 4 4m9-6h3v2a4 4 0 0 1-4 4" /></svg>
+</span>
             <strong>Eindstand</strong>
             <small>Bekijk het klassement</small>
           </button>
 
           <button class="dashboard-tile" data-view="wedstrijden">
-            <span class="tile-icon">🎣</span>
+            <span class="tile-icon">
+  <svg viewBox="0 0 24 24"><path d="M3 21 21 3M7 17l-3 3m8-11 3 3m-7-7 3 3M14 4l6 6M3 21h4" /></svg>
+</span>
             <strong>Wedstrijden</strong>
             <small>Alle competitie-uitslagen</small>
           </button>
 
           <button class="dashboard-tile" data-view="zondag">
-            <span class="tile-icon">☀️</span>
+            <span class="tile-icon">
+  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+</span>
             <strong>Zondagwedstrijden</strong>
             <small>Bekijk de zondagcompetitie</small>
           </button>
 
           <button class="dashboard-tile" data-view="nacompetitie">
-            <span class="tile-icon">🥇</span>
+            <span class="tile-icon">
+  <svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0V4Zm4 9v7m-4 0h8M8 6H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4"/></svg>
+</span>
             <strong>Na-competitie</strong>
             <small>Uitslagen en eindstand</small>
           </button>
 
           <button class="dashboard-tile" data-view="deelnemers">
-            <span class="tile-icon">👥</span>
+            <span class="tile-icon">
+  <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m2-15a3 3 0 0 1 0 6m1 3a5 5 0 0 1 3 5v1"/></svg>
+</span>
             <strong>Deelnemers</strong>
             <small>Zoek een visser</small>
           </button>
 
           <button class="dashboard-tile" data-view="vissen">
-            <span class="tile-icon">🐟</span>
+            <span class="tile-icon">
+  <svg viewBox="0 0 24 24"><path d="M3 12s4-6 11-6c3 0 5 2 7 6-2 4-4 6-7 6-7 0-11-6-11-6Z"/><path d="M3 12 1 8v8l2-4Zm11-2h.01"/></svg>
+</span>
             <strong>Grootste vis</strong>
             <small>Bekijk de vangsten</small>
           </button>
