@@ -648,12 +648,78 @@ footer {
 
 .recent-result-row {
   display: grid;
-  grid-template-columns: 28px 1fr auto;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
   align-items: center;
-  gap: 8px;
-  padding: 10px 0;
+  gap: 10px;
+  padding: 13px 8px;
   border-bottom: 1px solid #eaf1f6;
+  font-size: 14px;
+}
+
+.recent-result-row strong {
+  color: #124f75;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.recent-result-row > span:last-child {
+  font-weight: bold;
+  color: #263b4d;
+  white-space: nowrap;
   font-size: 13px;
+}
+
+.recent-rank {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 17px;
+  font-weight: bold;
+  background: #eaf4fb;
+  color: #124f75;
+}
+
+/* Podiumkleuren */
+.recent-result-row:nth-child(2) .recent-rank {
+  background: #fff1bd;
+  color: #9a6b00;
+}
+
+.recent-result-row:nth-child(3) .recent-rank {
+  background: #e8edf2;
+  color: #536273;
+}
+
+.recent-result-row:nth-child(4) .recent-rank {
+  background: #f5dfd0;
+  color: #99552c;
+}
+
+.recent-card {
+  padding: 22px;
+  border: 1px solid #d0e4f5;
+  border-top: 4px solid #124f75;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(18, 79, 117, 0.07);
+}
+
+.recent-card h3 {
+  font-size: 19px;
+  margin: 8px 0 16px;
+}
+
+.recent-date {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #eaf4fb;
+  color: #124f75;
+  font-weight: bold;
+  font-size: 12px;
 }
 
 .recent-rank {
