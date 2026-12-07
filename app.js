@@ -1151,7 +1151,23 @@ const standRows = (DATA.naStand || []).map(x =>
       ${table(['Nr.','Naam','Datum','Viswater','Lengte'], rows)}
     </div>`;
   }
+
+  if (view !== 'home') {
+    const homeButton = document.createElement('button');
+    homeButton.className = 'home-back-button';
+    homeButton.textContent = '← Startpagina';
+
+    homeButton.addEventListener('click', () => {
+      view = 'home';
+      render();
+      herstelNavigatie();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    el.prepend(homeButton);
+  }
 }
+
 function toonRecenteWedstrijden() {
   const box = document.querySelector('#recent-results');
   if (!box) return;
