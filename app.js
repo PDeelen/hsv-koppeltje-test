@@ -1159,7 +1159,7 @@ const standRows = (DATA.naStand || []).map(x =>
   if (view !== 'home') {
     const homeButton = document.createElement('button');
     homeButton.className = 'home-back-button';
-    homeButton.textContent = '← Startpagina';
+    homeButton.innerHTML = '<span class="home-icon">⌂</span> Terug naar overzicht';
 
     homeButton.addEventListener('click', () => {
       view = 'home';
