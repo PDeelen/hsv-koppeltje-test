@@ -903,6 +903,8 @@ function table(headers, rows) {
 
 function render() {
   const el = document.querySelector('#content');
+  
+  document.body.classList.toggle('home-view', view === 'home');
 
   if (view === 'home') {
 
