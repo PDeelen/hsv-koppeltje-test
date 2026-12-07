@@ -1029,3 +1029,7 @@ body:not(.home-view) #tabs {
     line-height: 1 !important;
   }
 }
+
+.home-dashboard .recent-grid {
+  margin-top: 24px;
+}
