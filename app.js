@@ -821,7 +821,6 @@ function gewicht(v) {
 document.querySelectorAll('#tabs button').forEach(b =>
   b.addEventListener('click', () => {
     view = b.dataset.view;
-    localStorage.setItem('hsv-laatste-tab', view);
 
 render();
 
