@@ -1045,7 +1045,7 @@ body:not(.home-view) #tabs {
 
 /* Ruimte tussen starttegels en recente uitslagen */
 #recent-results {
-  margin-top: 35px !important;
+  margin-top: 25px !important;
   padding-top: 10px;
 }
 
