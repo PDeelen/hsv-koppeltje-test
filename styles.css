@@ -894,9 +894,6 @@ footer {
 
 /* Oude header verbergen op de startpagina */
 
-.home-view > header {
-  display: none !important;
-}
 
 /* Terug naar startpagina */
 
@@ -972,7 +969,6 @@ footer {
 }
 
 /* Oude header en navigatie verbergen buiten de startpagina */
-body:not(.home-view) header,
 body:not(.home-view) #tabs {
   display: none !important;
 }
