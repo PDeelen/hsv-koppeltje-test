@@ -699,27 +699,31 @@ footer {
 }
 
 .recent-card {
-  padding: 22px;
+  padding: 20px;
   border: 1px solid #d0e4f5;
-  border-top: 4px solid #124f75;
   border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 4px 14px rgba(18, 79, 117, 0.07);
-}
-
-.recent-card h3 {
-  font-size: 19px;
-  margin: 8px 0 16px;
+  background: white;
 }
 
 .recent-date {
-  display: inline-block;
-  padding: 5px 10px;
-  border-radius: 20px;
-  background: #eaf4fb;
-  color: #124f75;
+  color: #1680a8;
+  font-size: 13px;
   font-weight: bold;
-  font-size: 12px;
+}
+
+.recent-card h3 {
+  color: #124f75;
+  margin: 8px 0 18px;
+}
+
+.recent-result-row {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eaf1f6;
+  font-size: 13px;
 }
 
 .recent-rank {
