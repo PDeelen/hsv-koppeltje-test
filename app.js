@@ -52,7 +52,17 @@ const csvUrl = id =>
   `${BASIS_URL}${id}&single=true&output=csv`;
 
 let DATA;
-let view = 'home';
+const opgeslagenView = sessionStorage.getItem('hsv-view');
+
+let view = [
+  'home',
+  'stand',
+  'wedstrijden',
+  'zondag',
+  'nacompetitie',
+  'deelnemers',
+  'vissen'
+].includes(opgeslagenView) ? opgeslagenView : 'home';
 
 fetch('data.json')
   .then(r => {
