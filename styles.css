@@ -1033,3 +1033,12 @@ body:not(.home-view) #tabs {
 .home-dashboard .recent-grid {
   margin-top: 24px;
 }
+
+/* Meer ruimte boven de titel Recente uitslagen */
+.home-dashboard .section-title {
+  margin-bottom: 18px;
+}
+
+.home-dashboard h2.section-title:not(:first-child) {
+  margin-top: 40px;
+}
