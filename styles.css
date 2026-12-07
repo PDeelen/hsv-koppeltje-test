@@ -1042,3 +1042,14 @@ body:not(.home-view) #tabs {
 .home-dashboard h2.section-title:not(:first-child) {
   margin-top: 40px;
 }
+
+/* Ruimte tussen starttegels en recente uitslagen */
+#recent-results {
+  margin-top: 45px !important;
+  padding-top: 10px;
+}
+
+#recent-results > .section-title {
+  margin-top: 0 !important;
+  margin-bottom: 18px !important;
+}
