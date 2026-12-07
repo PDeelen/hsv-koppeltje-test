@@ -10,15 +10,20 @@ body {
   font: 16px/1.5 system-ui, -apple-system, Segoe UI, sans-serif;
 }
 
+
 header {
   background: #124f75;
   color: white;
   padding: 12px max(20px, calc((100vw - 980px)/2));
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
 }
+
 
 .brand {
   display: flex;
