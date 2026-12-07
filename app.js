@@ -923,14 +923,6 @@ function render() {
     el.innerHTML = `
       <section class="home-dashboard">
 
-        <div class="welcome-card">
-          <img src="logo.png" alt="HSV 't Koppeltje">
-          <div>
-            <h2>Welkom bij HSV ’t Koppeltje</h2>
-            <p>Alle uitslagen en wedstrijdresultaten van ${JAAR}</p>
-          </div>
-        </div>
-
         <h2 class="section-title">Bekijk de uitslagen</h2>
 
         <div class="dashboard-grid">
