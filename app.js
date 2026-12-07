@@ -911,6 +911,7 @@ function table(headers, rows) {
 }
 
 function render() {
+  sessionStorage.setItem('hsv-view', view);
 
   const el = document.querySelector('#content');
   
