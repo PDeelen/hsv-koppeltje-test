@@ -968,12 +968,6 @@ footer {
   }
 }
 
-/* Oude header en navigatie verbergen buiten de startpagina */
-body:not(.home-view) #tabs {
-  display: none !important;
-}
-
-
 /* Header sluit volledig aan op het scherm */
 html,
 body {
