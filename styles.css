@@ -743,3 +743,26 @@ footer {
 .home-view > header {
   display: none !important;
 }
+
+/* Terug naar startpagina */
+
+.home-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #124f75;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.home-back-button:hover {
+  background: #1976a5;
+  transform: translateX(-3px);
+}
