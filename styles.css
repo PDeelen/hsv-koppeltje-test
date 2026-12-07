@@ -962,8 +962,8 @@ footer {
   }
 }
 
-/* Oude header en navigatie verbergen in alle schermen */
-body:not(.home-view) > header,
+/* Oude header en navigatie verbergen buiten de startpagina */
+body:not(.home-view) header,
 body:not(.home-view) #tabs {
   display: none !important;
 }
