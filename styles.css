@@ -987,3 +987,13 @@ body > header {
   margin: 0;
   border-radius: 0;
 }
+
+/* Startpagina: ruimte boven de titel verkleinen */
+.home-dashboard {
+  padding-top: 5px;
+}
+
+.home-dashboard .section-title {
+  margin-top: 0;
+  margin-bottom: 18px;
+}
