@@ -903,22 +903,26 @@ footer {
 .home-back-button {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  margin-bottom: 14px;
-  padding: 5px 8px;
+  gap: 7px;
+  margin: 0 0 16px 0;
+  padding: 6px 10px;
   border: none;
-  border-radius: 6px;
-  background: transparent;
+  border-radius: 7px;
+  background: #eaf4fb;
   color: #124f75;
   font-size: 13px;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s, color 0.2s;
+  transition: background 0.2s;
 }
 
 .home-back-button:hover {
-  background: #eaf4fb;
-  color: #1976a5;
+  background: #d7eaf6;
+}
+
+.home-icon {
+  font-size: 20px;
+  line-height: 1;
 }
 
 
