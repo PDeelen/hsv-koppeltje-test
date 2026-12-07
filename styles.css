@@ -961,3 +961,9 @@ footer {
     padding: 11px;
   }
 }
+
+/* Oude header en navigatie verbergen in alle schermen */
+body:not(.home-view) > header,
+body:not(.home-view) #tabs {
+  display: none !important;
+}
