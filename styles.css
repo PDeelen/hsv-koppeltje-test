@@ -516,10 +516,72 @@ footer {
   }
 }
 
-@media (min-width: 700px) {
-  #content {
-    padding: 22px 0;
+@media (max-width:700px) {
+
+  .welcome-card {
+    padding: 16px;
+    gap: 12px;
+    border-radius: 14px;
   }
+
+  .welcome-card img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .welcome-card h2 {
+    font-size: 18px;
+  }
+
+  .welcome-card p {
+    font-size: 13px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .dashboard-tile {
+    min-height: 120px;
+    padding: 14px;
+    border-radius: 14px;
+    gap: 8px;
+  }
+
+  .tile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+
+  .tile-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .dashboard-tile strong {
+    font-size: 15px;
+  }
+
+  .dashboard-tile small {
+    font-size: 12px;
+  }
+
+  .recent-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .recent-card {
+    padding: 16px;
+  }
+
+  .section-title {
+    font-size: 19px;
+    margin: 24px 0 14px;
+  }
+}
 
   .intro {
     padding-top: 34px;
