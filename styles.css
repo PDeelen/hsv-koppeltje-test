@@ -1053,7 +1053,3 @@ body:not(.home-view) #tabs {
   margin-top: 0 !important;
   margin-bottom: 18px !important;
 }
-
-.home-dashboard > .section-title {
-  margin-top: 5px !important;
-}
