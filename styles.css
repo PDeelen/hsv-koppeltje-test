@@ -1053,3 +1053,12 @@ body:not(.home-view) #tabs {
   margin-top: 0 !important;
   margin-bottom: 18px !important;
 }
+
+.home-view #content {
+  padding-top: 5px !important;
+}
+
+.home-view .home-dashboard {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
