@@ -1036,7 +1036,7 @@ body:not(.home-view) #tabs {
 
 /* Meer ruimte boven de titel Recente uitslagen */
 .home-dashboard .section-title {
-  margin-bottom: 10px;
+  margin-bottom: 18px;
 }
 
 .home-dashboard h2.section-title:not(:first-child) {
