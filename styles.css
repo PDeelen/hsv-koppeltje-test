@@ -910,7 +910,7 @@ footer {
   border-radius: 7px;
   background: #eaf4fb;
   color: #124f75;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   transition: background 0.2s;
@@ -1020,7 +1020,7 @@ body:not(.home-view) #tabs {
     border: none !important;
     border-radius: 7px !important;
     box-shadow: none !important;
-    font-size: 13px !important;
+    font-size: 15px !important;
     font-weight: 600 !important;
   }
 
